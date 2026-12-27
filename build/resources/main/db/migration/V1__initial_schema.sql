@@ -1,0 +1,1 @@
+-- Baseline migration. Add application tables in later migrations.

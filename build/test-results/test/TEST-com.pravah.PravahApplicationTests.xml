@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pravah.PravahApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-27T17:06:31.663Z" hostname="LAPTOP" time="1.009">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.pravah.PravahApplicationTests" time="1.009"/>
+  <system-out><![CDATA[09:06:20.160 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.pravah.PravahApplication for test class com.pravah.PravahApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-27T09:06:21.327-08:00  INFO 25180 --- [pravah] [    Test worker] com.pravah.PravahApplicationTests        : Starting PravahApplicationTests using Java 21.0.13.1 with PID 25180 (started by hp in C:\Users\hp\Documents\Projects\Pravah)
+2026-12-27T09:06:21.332-08:00  INFO 25180 --- [pravah] [    Test worker] com.pravah.PravahApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2026-12-27T09:06:23.654-08:00  INFO 25180 --- [pravah] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-27T09:06:23.717-08:00  INFO 25180 --- [pravah] [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 36 ms. Found 0 JPA repository interfaces.
+2026-12-27T09:06:25.664-08:00  INFO 25180 --- [pravah] [    Test worker] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:pravah-test (H2 2.3)
+2026-12-27T09:06:25.747-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-12-27T09:06:25.752-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.035s)
+2026-12-27T09:06:25.780-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-12-27T09:06:25.860-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-12-27T09:06:25.879-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - initial schema"
+2026-12-27T09:06:25.915-08:00  INFO 25180 --- [pravah] [    Test worker] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "PUBLIC", now at version v1 (execution time 00:00.005s)
+2026-12-27T09:06:26.197-08:00  INFO 25180 --- [pravah] [    Test worker] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-27T09:06:26.402-08:00  INFO 25180 --- [pravah] [    Test worker] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2026-12-27T09:06:26.614-08:00  INFO 25180 --- [pravah] [    Test worker] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-27T09:06:27.480-08:00  INFO 25180 --- [pravah] [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-27T09:06:27.675-08:00  INFO 25180 --- [pravah] [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.springframework.jdbc.datasource.DriverManagerDataSource@4861cca9']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-27T09:06:28.510-08:00  INFO 25180 --- [pravah] [    Test worker] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-27T09:06:28.522-08:00  INFO 25180 --- [pravah] [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-27T09:06:31.060-08:00  INFO 25180 --- [pravah] [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-12-27T09:06:31.353-08:00  INFO 25180 --- [pravah] [    Test worker] com.pravah.PravahApplicationTests        : Started PravahApplicationTests in 10.759 seconds (process running for 13.635)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\hp\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
