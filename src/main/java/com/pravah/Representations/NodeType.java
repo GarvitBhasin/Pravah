@@ -1,11 +1,13 @@
-package com.pravah.workflows.node;
+package com.pravah.Representations;
 
 public enum NodeType {
-    MANUAL_TRIGGER,
-    LLM,
-    PYTHON_CODE,
-    HTTP_REQUEST,
-    CONDITION,
-    MERGE,
-    HUMAN_APPROVAL
+  GMAIL_FETCH,
+  GMAIL_SEND,
+  IMAGE_GENERATION,
+  LLM,
+  LLM_VISION,
+  MONGODB,
+  POSTGRES,
+  PYTHON_CODE,
+  WEB_SEARCH
 }

@@ -1,0 +1,2 @@
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\PravahApplicationTests$DatabaseTestConfiguration.class
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\PravahApplicationTests.class

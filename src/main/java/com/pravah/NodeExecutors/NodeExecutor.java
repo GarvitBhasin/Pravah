@@ -1,11 +1,11 @@
-package com.pravah.executors;
+package com.pravah.NodeExecutors;
 
 import com.fasterxml.jackson.databind.JsonNode;
-import com.pravah.workflows.node.Node;
-import com.pravah.workflows.node.NodeType;
+import com.pravah.Representations.Node;
+import com.pravah.Representations.NodeType;
 
 public interface NodeExecutor {
-    NodeType getNodeType();
+  NodeType getNodeType();
 
-    JsonNode execute(Node node, JsonNode input);
+  JsonNode execute(Node node, JsonNode input);
 }
