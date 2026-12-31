@@ -27,14 +27,6 @@ public record WorkflowOutput(
       JsonNode input,
       JsonNode output,
       Map<Node, NodeOutput> nodeResults) {
-    this(
-        UUID.randomUUID(),
-        workflowId,
-        status,
-        startedAt,
-        completedAt,
-        input,
-        output,
-        nodeResults);
+    this(UUID.randomUUID(), workflowId, status, startedAt, completedAt, input, output, nodeResults);
   }
 }

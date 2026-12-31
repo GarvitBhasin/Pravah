@@ -13,9 +13,11 @@ public class DAGValidator {
     Objects.requireNonNull(nodes, "nodes cannot be null");
     Objects.requireNonNull(edges, "edges cannot be null");
 
-    this.nodes = nodes.entrySet().stream()
-        .collect(java.util.stream.Collectors.toUnmodifiableMap(
-            Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
+    this.nodes =
+        nodes.entrySet().stream()
+            .collect(
+                java.util.stream.Collectors.toUnmodifiableMap(
+                    Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
     this.edges = Set.copyOf(edges);
   }
 

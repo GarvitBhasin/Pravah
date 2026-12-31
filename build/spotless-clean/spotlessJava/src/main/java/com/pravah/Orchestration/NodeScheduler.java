@@ -11,7 +11,7 @@ import java.time.Instant;
 import java.util.*;
 import java.util.concurrent.*;
 
-public class NodeScheduler {
+public final class NodeScheduler {
 
   private final Workflow workflow;
   private final Map<Node, Set<Edge>> nodes;
@@ -61,8 +61,9 @@ public class NodeScheduler {
     // Deque for tasks available for execution
     Queue<Node> readyQueue = new ArrayDeque<>();
 
-    for (Node node : indegrees.keySet()) {
-      if (indegrees.get(node) == 0) {
+    for (Map.Entry<Node, Integer> entry : indegrees.entrySet()) {
+      if (entry.getValue() == 0) {
+        Node node = entry.getKey();
         readyQueue.add(node);
       }
     }

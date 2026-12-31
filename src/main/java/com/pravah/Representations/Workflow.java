@@ -33,9 +33,11 @@ public final class Workflow {
 
     this.id = id;
     this.name = name;
-    this.nodes = nodes.entrySet().stream()
-        .collect(java.util.stream.Collectors.toUnmodifiableMap(
-            Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
+    this.nodes =
+        nodes.entrySet().stream()
+            .collect(
+                java.util.stream.Collectors.toUnmodifiableMap(
+                    Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
     this.edges = Set.copyOf(edges);
   }
 
@@ -53,8 +55,9 @@ public final class Workflow {
 
   public Map<Node, Set<Edge>> nodes() {
     return nodes.entrySet().stream()
-        .collect(java.util.stream.Collectors.toUnmodifiableMap(
-            Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
+        .collect(
+            java.util.stream.Collectors.toUnmodifiableMap(
+                Map.Entry::getKey, entry -> Set.copyOf(entry.getValue())));
   }
 
   public Set<Edge> edges() {
