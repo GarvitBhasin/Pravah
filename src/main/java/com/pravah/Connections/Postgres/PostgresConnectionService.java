@@ -40,17 +40,17 @@ public class PostgresConnectionService {
             .orElseThrow(() -> new IllegalArgumentException("PostgreSQL connection not found"));
 
     // Decrypt the saved password
-    String password = encryptor.decrypt(savedConnection.encryptedPassword());
+    String password = encryptor.decrypt(savedConnection.getEncryptedPassword());
 
     // Construct the external PostgreSQL connection URL
     String url =
         String.format(
             "jdbc:postgresql://%s:%d/%s",
-            savedConnection.host(), savedConnection.port(), savedConnection.databaseName());
+            savedConnection.getHost(), savedConnection.getPort(), savedConnection.getDatabaseName());
 
     // Connect to the external PostgreSQL database and execute the query
     try (java.sql.Connection connection =
-            DriverManager.getConnection(url, savedConnection.username(), password);
+            DriverManager.getConnection(url, savedConnection.getUsername(), password);
         PreparedStatement statement = connection.prepareStatement(query)) {
       statement.setMaxRows(maxRows);
 
@@ -153,12 +153,12 @@ public class PostgresConnectionService {
 
     Objects.requireNonNull(editingValue, "Editing value cannot be null");
 
-    String connectionName = old.connectionName();
-    String databaseName = old.databaseName();
-    String host = old.host();
-    int port = old.port();
-    String username = old.username();
-    String encryptedPassword = old.encryptedPassword();
+    String connectionName = old.getConnectionName();
+    String databaseName = old.getDatabaseName();
+    String host = old.getHost();
+    int port = old.getPort();
+    String username = old.getUsername();
+    String encryptedPassword = old.getEncryptedPassword();
 
     switch (field) {
       case "connectionName" -> connectionName = editingValue.asText();
