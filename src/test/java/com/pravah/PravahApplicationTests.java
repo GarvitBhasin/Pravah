@@ -1,26 +1,35 @@
 package com.pravah;
 
-import javax.sql.DataSource;
+import static org.assertj.core.api.Assertions.assertThat;
+
+import com.pravah.Connections.Postgres.PostgresConnectionController;
+import com.pravah.NodeExecutors.ExecutorRouter;
+import com.pravah.NodeExecutors.NodeExecutor;
+import java.util.List;
 import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.boot.test.context.TestConfiguration;
-import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Primary;
-import org.springframework.jdbc.datasource.DriverManagerDataSource;
 
-@SpringBootTest
+@SpringBootTest(
+    properties = {
+      "pravah.security.encryption-key=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+      "spring.datasource.url=jdbc:h2:mem:pravah-test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1",
+      "spring.datasource.username=sa",
+      "spring.datasource.password=",
+      "spring.jpa.hibernate.ddl-auto=create-drop",
+      "spring.flyway.enabled=false"
+    })
+@AutoConfigureMockMvc
 class PravahApplicationTests {
-
-  @TestConfiguration
-  static class DatabaseTestConfiguration {
-    @Bean
-    @Primary
-    DataSource testDataSource() {
-      return new DriverManagerDataSource(
-          "jdbc:h2:mem:pravah-test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1", "sa", "");
-    }
-  }
+  @Autowired ExecutorRouter router;
+  @Autowired List<NodeExecutor> executors;
+  @Autowired PostgresConnectionController controller;
 
   @Test
-  void contextLoads() {}
+  void contextLoadsAndRegisteredComponentsAreInjectable() {
+    assertThat(router).isNotNull();
+    assertThat(executors).isNotEmpty();
+    assertThat(controller).isNotNull();
+  }
 }

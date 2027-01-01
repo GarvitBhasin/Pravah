@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pravah.Representations.WorkflowTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2027-01-01T01:49:10.335Z" hostname="LAPTOP" time="0.014">
+  <properties/>
+  <testcase name="rejectsEmptyOrInvalidInputs()" classname="com.pravah.Representations.WorkflowTest" time="0.005"/>
+  <testcase name="acceptsValidGraphAndDefensivelyCopiesNestedCollections()" classname="com.pravah.Representations.WorkflowTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

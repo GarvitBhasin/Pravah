@@ -1,2 +1,5 @@
-C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\PravahApplicationTests$DatabaseTestConfiguration.class
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\Orchestration\NodeSchedulerTest.class
 C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\PravahApplicationTests.class
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\Representations\DAGValidatorTest.class
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\Representations\NodeTest.class
+C:\Users\hp\Documents\Projects\Pravah\build\classes\java\test\com\pravah\Representations\WorkflowTest.class

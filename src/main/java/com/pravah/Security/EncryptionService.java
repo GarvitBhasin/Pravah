@@ -11,7 +11,7 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 @Service
-public class EncryptionService {
+public final class EncryptionService {
 
   private static final String ALGORITHM = "AES/GCM/NoPadding";
   private static final String VERSION = "v1:";
