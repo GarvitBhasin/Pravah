@@ -6,7 +6,7 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import com.pravah.Connections.Postgres.PostgresConnection;
 import com.pravah.Connections.Postgres.PostgresConnectionService;
-import com.pravah.Connections.Security.EncryptionService;
+import com.pravah.Security.EncryptionService;
 import com.pravah.NodeExecutors.NodeExecutor;
 import com.pravah.Representations.Node;
 import com.pravah.Representations.NodeType;

@@ -25,6 +25,9 @@ public class DAGValidator {
   }
 
   public boolean isValidGraph() {
+
+    if (!hasConsistentEdges()) return false;
+
     for (Edge edge : edges) {
       if (!graph.keySet().contains(edge.sourceNode())
           || !graph.keySet().contains(edge.targetNode())) {
@@ -59,5 +62,26 @@ public class DAGValidator {
     completed.add(node);
 
     return true;
+  }
+
+  private boolean hasConsistentEdges() {
+    Set<Edge> graphEdges = new HashSet<>();
+
+    for (Map.Entry<Node, Set<Edge>> entry : graph.entrySet()) {
+
+      Node sourceNode = entry.getKey();
+
+      for (Edge edge : entry.getValue()) {
+
+        // Ensure the edge is stored under its actual source node
+        if (!edge.sourceNode().equals(sourceNode)) {
+          return false;
+        }
+
+        graphEdges.add(edge);
+      }
+    }
+
+    return graphEdges.equals(edges);
   }
 }

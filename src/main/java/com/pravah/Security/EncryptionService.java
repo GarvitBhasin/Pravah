@@ -1,4 +1,4 @@
-package com.pravah.Connections.Security;
+package com.pravah.Security;
 
 import java.security.GeneralSecurityException;
 import java.security.SecureRandom;

@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="com.pravah.Representations.NodeTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2027-01-01T01:49:10.298Z" hostname="LAPTOP" time="0.034">
-  <properties/>
-  <testcase name="rejectsInvalidFields()" classname="com.pravah.Representations.NodeTest" time="0.021"/>
-  <testcase name="createsUuidAndDefensivelyCopiesObjectConfig()" classname="com.pravah.Representations.NodeTest" time="0.012"/>
-  <system-out><![CDATA[]]></system-out>
-  <system-err><![CDATA[]]></system-err>
-</testsuite>

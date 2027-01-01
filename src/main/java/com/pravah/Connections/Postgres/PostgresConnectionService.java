@@ -1,7 +1,7 @@
 package com.pravah.Connections.Postgres;
 
 import com.fasterxml.jackson.databind.JsonNode;
-import com.pravah.Connections.Security.EncryptionService;
+import com.pravah.Security.EncryptionService;
 import java.util.List;
 import java.util.Objects;
 import java.util.UUID;
